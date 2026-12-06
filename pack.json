@@ -1,4 +1,3 @@
-json
 
 {
   "name": "lichessneopack-leathery",
@@ -8,8 +7,8 @@ json
     "capture": "capture.ogg",
     "castle": "castle.ogg",
     "promote": "promote.ogg",
-    "game-start": "game-start.ogg"
-    "game-end": "game-end.ogg"
+    "game-start": "game-start.ogg",
+    "game-end": "game-end.ogg",
     "move-check": "move-check.ogg"
   }
 }
