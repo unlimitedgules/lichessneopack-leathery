@@ -1,0 +1,14 @@
+json
+
+{
+  "name": "Leathery",
+  "sounds": {
+    "move-self": "move-self.ogg",
+    "move-opponent": "move-opponent.ogg",
+    "capture": "capture.ogg",
+    "castle": "castle.ogg",
+    "promote": "promote.ogg",
+    "game-start": "game-start.ogg"
+    "game-end": "game-end.ogg"
+  }
+}
