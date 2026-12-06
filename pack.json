@@ -10,6 +10,6 @@ json
     "promote": "promote.ogg",
     "game-start": "game-start.ogg"
     "game-end": "game-end.ogg"
-    "move-check: "move-check.ogg"
+    "move-check": "move-check.ogg"
   }
 }
